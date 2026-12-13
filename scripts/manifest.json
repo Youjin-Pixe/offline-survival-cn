@@ -1,0 +1,27 @@
+{
+  "version": "0.1.0",
+  "generated_date": "2026-12-13",
+  "modules": [
+    { "id": "first-aid", "name": "急救与医疗", "path": "knowledge/first-aid", "docs": 4 },
+    { "id": "disaster", "name": "自然灾害", "path": "knowledge/disaster", "docs": 3 },
+    { "id": "wilderness", "name": "户外与求生", "path": "knowledge/wilderness", "docs": 4 },
+    { "id": "emergency-contacts", "name": "应急电话与流程", "path": "knowledge/emergency-contacts", "docs": 1 },
+    { "id": "preparedness", "name": "备灾与物资", "path": "knowledge/preparedness", "docs": 3 },
+    { "id": "maps", "name": "离线地图", "path": "tools/maps", "tools": 3 },
+    { "id": "documents", "name": "离线文档", "path": "tools/documents", "tools": 3 },
+    { "id": "utilities", "name": "便携工具集", "path": "tools/utilities", "tools": 7 },
+    { "id": "communication", "name": "离线通信", "path": "tools/communication", "tools": 3 },
+    { "id": "translation", "name": "离线翻译", "path": "tools/translation", "tools": 2 },
+    { "id": "local-ai", "name": "本地 AI 断网问答", "path": "local-ai", "docs": 3 },
+    { "id": "build", "name": "一键打包脚本", "path": "scripts", "files": 2 }
+  ],
+  "readme_entries": 22,
+  "_readme_entries_note": "README Modules 章节按场景分组的条目总数（- **模块名** — 说明 形式）。check.js 校验 README 实际条目数与此值一致，新增条目必须同步更新本字段。",
+  "stats": {
+    "total_modules": 12,
+    "knowledge_docs": 15,
+    "tool_docs": 18,
+    "knowledge_verified": 6,
+    "knowledge_needs_review": 9
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "_comment": "offline-survival-cn 权威来源清单。每条知识文档 frontmatter 的 sources 字段必须能在本文件找到对应 URL。",
+  "_policy": "只收录核实日期当天实际抓取并读到原文的来源。未能读到正文、仅核实到标题或入口的，在 note 字段明确标注。",
+  "_verified_date": "2026-12-13",
+  "sources": [
+    {
+      "id": "hlj-cpr-aed",
+      "title": "遇到心搏骤停者，你会心肺复苏和使用AED吗？",
+      "url": "https://www.hlj.gov.cn/hljapp/c116063/202601/c00_31904829.shtml",
+      "category": "first-aid",
+      "authority": "黑龙江省人民政府网（来源标注「健康中国」）",
+      "verified_date": "2026-12-13",
+      "covers": "成人 CPR 按压深度/频率/位置/30:2、开放气道、AED 五步操作、判断心搏骤停",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "wuxi-cpr",
+      "title": "心肺复苏术",
+      "url": "https://wjw.wuxi.gov.cn/doc/2023/03/29/3917975.shtml",
+      "category": "first-aid",
+      "authority": "无锡市卫生健康委员会（无锡市急救中心主办）",
+      "verified_date": "2026-12-13",
+      "covers": "心搏骤停判断体征、按压频率 100-120 次/分、深度至少 5 厘米、按压中断不超过 10 秒、30:2",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "weihai-bleeding",
+      "title": "威海市卫生健康委员会 急救常识 卫生应急知识--创伤基本救护止血术",
+      "url": "https://wsjkw.weihai.gov.cn/art/2026/2/3/art_29459_6132286.html",
+      "category": "first-aid",
+      "authority": "威海市卫生健康委员会",
+      "verified_date": "2026-12-13",
+      "covers": "直接压迫止血法、敷料浸透处理、异物不可取出、止血带适应证与七条要点",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "zaozhuang-bleeding",
+      "title": "创伤出血时院前急救待援期公众如何应对？",
+      "url": "http://wsjkw.zaozhuang.gov.cn/ztzl/20d/202502/t20250224_2015520.html",
+      "category": "first-aid",
+      "authority": "枣庄市卫生健康委员会",
+      "verified_date": "2026-12-13",
+      "covers": "直接压迫止血、止血带仅在直接压迫无效时使用、「能插入两指」松紧标准、加压包扎适度标准",
+      "status": "正文已读并引用原文关键句",
+      "note": "该页为公众科普文，止血带松紧标准与威海卫健委培训文本存在口径差异，项目采用威海版本"
+    },
+    {
+      "id": "jiaxing-fracture",
+      "title": "骨折后如何采取固定？",
+      "url": "https://hsz.jiaxing.gov.cn/art/2021/8/9/art_1229558332_399.html",
+      "category": "first-aid",
+      "authority": "嘉兴市红十字会",
+      "verified_date": "2026-12-13",
+      "covers": "骨折固定 8 条原则、操作要点（衬垫、先上后下、露出指趾端）",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "weihai-fracture",
+      "title": "威海市卫生健康委员会 急救常识 卫生应急知识--骨折",
+      "url": "https://wsjkw.weihai.gov.cn/art/2024/3/13/art_29459_4529028.html",
+      "category": "first-aid",
+      "authority": "威海市卫生健康委员会",
+      "verified_date": "2026-12-13",
+      "covers": "无夹板时用躯干或健侧肢体固定、脊柱骨折平卧搬运、断骨不可复位、伤口不冲洗不用药、包扎后麻痹立即松开",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "beijing-burns-nhc",
+      "title": "烫伤后可以涂抹牙膏、酱油或者用冰块直接冷敷……是真是假？",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260625_4717559.html",
+      "category": "first-aid",
+      "authority": "北京市人民政府门户网站「首都之窗」（来源标注：国家卫生健康委员会）",
+      "verified_date": "2026-12-13",
+      "covers": "烧烫伤「冲、脱、泡、盖、送」五步规范操作；冲洗 15-30 分钟；禁忌；就医指征",
+      "status": "正文已读并引用原文关键句",
+      "note": "国家卫生健康委官网（nhc.gov.cn）本次返回 HTTP 412 无法直读，内容取自北京市政府门户网站转载、来源标注为国家卫健委的页面"
+    },
+    {
+      "id": "beijing-burns-detail",
+      "title": "烫伤、烧伤别乱处理！教你正确急救步骤",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202605/t20260507_4640118.html",
+      "category": "first-aid",
+      "authority": "北京市人民政府门户网站（来源标注：北京市卫生健康委员会）",
+      "verified_date": "2026-12-13",
+      "covers": "冲洗水温 15-25℃、时长 15-30 分钟、浸泡时长与禁忌清单、化学烧伤冲洗至少 20 分钟且不中和酸碱、就医指征",
+      "status": "正文已读并引用原文关键句",
+      "note": "与国家卫健委版在浸泡时长上存在口径差异，项目采用限制更严的北京市版并保留禁忌"
+    },
+    {
+      "id": "shaanxi-choking",
+      "title": "海姆立克急救法升级了",
+      "url": "https://sxwjw.shaanxi.gov.cn/ywgz/gbbj/t_3607774.html",
+      "category": "first-aid",
+      "authority": "陕西省卫生健康委员会（署名：北京大学人民医院急诊内科 迟骋 刘思齐）",
+      "verified_date": "2026-12-13",
+      "covers": "重度梗阻判断标准、「背5冲5」原则、成人背5腹5、婴儿背5胸5禁腹部冲击、孕妇胸部冲击、失能转 CPR、善后观察 15 分钟",
+      "status": "正文已读并引用原文关键句",
+      "note": "文中冲击力度与深度数值（成人约 5 千克、深度不超过 4 厘米、婴儿 1.5-2.5 厘米）出自专家署名综述，非国家标准，项目已标注为需专业人员复核"
+    },
+    {
+      "id": "fuzhou-choking",
+      "title": "海姆立克急救法更新了",
+      "url": "https://www.fuzhou.gov.cn/zgfzzt/swjw/fzwj/jkkp/202601/t20260108_5268351.htm",
+      "category": "first-aid",
+      "authority": "福州市卫生健康委员会（受访者：福建省红十字应急救护培训中心 郑明华老师）",
+      "verified_date": "2026-12-13",
+      "covers": "流程更新说明、婴儿单手掌根替代双指、红十字系统教学口径、「剪刀石头布」定位法",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "guangzhou-choking",
+      "title": "速存！海姆立克急救法，有更新！每个人都该学的救命技能",
+      "url": "https://kepu.wjw.gz.gov.cn/home/jktt/content/mpost_4752.html",
+      "category": "first-aid",
+      "authority": "广州市健康科普信息平台（广州市卫生健康委员会主办，作品来源「科普中国」）",
+      "verified_date": "2026-12-13",
+      "covers": "成人与婴儿分型手法、孕妇胸部冲击、自救方法、失能转 CPR",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "redcross-top10",
+      "title": "中国红十字会第四届「全国十佳救护员」宣传选树活动新闻发布会实录",
+      "url": "https://www.redcross.org.cn/autoweb/hlwmh/third/hlwmh_hlwmhyjjh_299886.html?firstcode=",
+      "category": "first-aid",
+      "authority": "中国红十字会",
+      "verified_date": "2026-12-13",
+      "covers": "「黄金 4 分钟」与现场施救窗口、好人法为善意施救撑腰、AED 施救案例",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "redcross-aed",
+      "title": "「小胶囊」守护「黄金4分钟」",
+      "url": "https://www.redcross.org.cn/autoweb/hlwmh/third/hlwmh_hlwmhyjjh_300136.html?firstcode=",
+      "category": "first-aid",
+      "authority": "中国红十字会",
+      "verified_date": "2026-12-13",
+      "covers": "AED「听它说，跟它做」使用步骤表述",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "gov-110-12345",
+      "title": "国务院办公厅关于推动12345政务服务便民热线与110报警服务台高效对接联动的意见（国办发〔2022〕12号）",
+      "url": "https://www.gov.cn/zhengce/zhengceku/2022-05/16/content_5690655.htm",
+      "category": "emergency-contacts",
+      "authority": "国务院办公厅",
+      "verified_date": "2026-12-13",
+      "covers": "110 受理范围、12345 与 110 职责边界、119/120/122 列为紧急热线、紧急情况 110 先行处置、恶意骚扰处罚",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "gov-12345-optimize",
+      "title": "国务院办公厅关于进一步优化地方政务服务便民热线的指导意见（国办发〔2020〕53号）",
+      "url": "https://www.gov.cn/zhengce/zhengceku/2021-01/06/content_5577419.htm",
+      "category": "emergency-contacts",
+      "authority": "国务院办公厅",
+      "verified_date": "2026-12-13",
+      "covers": "12345 号码、7×24 小时人工服务、非紧急受理范围",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "gov-12345-improve",
+      "title": "国务院办公厅关于进一步规范和提升12345热线服务的意见（国办函〔2025〕66号）",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202506/content_7029401.htm",
+      "category": "emergency-contacts",
+      "authority": "国务院办公厅",
+      "verified_date": "2026-12-13",
+      "covers": "12345 热线定位、紧急热线事项即时转办",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "gov-12395",
+      "title": "国务院办公厅关于加强水上搜救工作的通知（国办函〔2019〕109号）",
+      "url": "https://www.gov.cn/zhengce/zhengceku/2019-11/08/content_5450144.htm",
+      "category": "emergency-contacts",
+      "authority": "国务院办公厅",
+      "verified_date": "2026-12-13",
+      "covers": "12395 水上遇险求救电话全覆盖",
+      "status": "正文已读并引用原文关键句"
+    },
+    {
+      "id": "gov-forest-fire",
+      "title": "森林草原防灭火条例",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202511/content_7049205.htm",
+      "category": "emergency-contacts",
+      "authority": "国务院",
+      "verified_date": "2026-12-13",
+      "covers": "县级以上地方政府应公布森林草原火警电话等报警方式；发现火情应立即报警",
+      "status": "正文已读并引用原文关键句",
+      "note": "该条例未给出全国统一森林火警号码，常见号码 12119 本次未核实到"
+    },
+    {
+      "id": "mem-home",
+      "title": "中华人民共和国应急管理部官网",
+      "url": "https://www.mem.gov.cn/",
+      "category": "general",
+      "authority": "应急管理部",
+      "verified_date": "2026-12-13",
+      "covers": "12350 安全生产举报投诉电话；官网栏目结构；全国应急避难场所综合信息管理服务平台入口",
+      "status": "首页已读并引用原文关键句"
+    },
+    {
+      "id": "mem-co-poisoning",
+      "title": "山东省东营市强化取暖季一氧化碳中毒防范工作",
+      "url": "https://www.mem.gov.cn/xw/gdyj/202612/t20261212_742403.shtml",
+      "category": "preparedness",
+      "authority": "应急管理部官网「地方应急」栏目（来源：山东省应急管理厅）",
+      "verified_date": "2026-12-13",
+      "covers": "「一隔离、二通风、三报警」口诀、加装一氧化碳报警仪、按取暖方式排查隐患、重点区域与重点人群",
+      "status": "正文已读并引用原文关键句",
+      "note": "原文未展开该口诀的具体含义，项目已标注为需专业人员复核"
+    },
+    {
+      "id": "mem-life-safety",
+      "title": "应急管理部「生活安全」应急科普栏目",
+      "url": "https://www.mem.gov.cn/kp/shaq/",
+      "category": "general",
+      "authority": "应急管理部",
+      "verified_date": "2026-12-13",
+      "covers": "户外安全、火灾、取暖、雨雪天气等科普文章的标题与发布日期",
+      "status": "仅核实文章标题与发布日期",
+      "note": "栏目内文章正文全部为微信公众号外链，抓取时触发人机验证，未读到任何正文。相关文档已据此标注为需专业人员复核。"
+    },
+    {
+      "id": "mem-natural-disaster",
+      "title": "应急管理部「自然灾害」应急科普栏目",
+      "url": "https://www.mem.gov.cn/kp/zrzh/",
+      "category": "disaster",
+      "authority": "应急管理部",
+      "verified_date": "2026-12-13",
+      "covers": "防汛防台风、地震谣言处罚等科普文章的标题与发布日期；「转移果断！通报表扬！」等案例标题",
+      "status": "仅核实文章标题与发布日期",
+      "note": "栏目内文章正文全部为微信公众号外链，抓取时触发人机验证，未读到任何正文。洪水台风文档已据此标注为需专业人员复核。"
+    },
+    {
+      "id": "cea-quake-science",
+      "title": "中国地震局「地震科普」栏目",
+      "url": "https://www.cea.gov.cn/cea/dzpd/dzcs/index.html",
+      "category": "disaster",
+      "authority": "中国地震局",
+      "verified_date": "2026-12-13",
+      "covers": "《地震来了，是躲还是跑？》《地震时如何做好自救互救》《如何做好家庭防震准备》《普通民众震后生活指南》《手把手教你打造家庭应急包》《应急避难场所有哪些级别和类型》《应急避难场所如何快速找到》等文章标题、发布日期与来源单位",
+      "status": "仅核实文章标题、发布日期与来源单位",
+      "note": "逐篇抓取后返回的页面只有标题、发布时间与来源，正文为空（疑为脚本动态加载或图片形式）。因此地震与备灾文档无法引用任何具体避险动作或物资清单的原文，已标注为需专业人员复核。"
+    },
+    {
+      "id": "bncs-platform",
+      "title": "全国应急避难场所综合信息管理服务平台",
+      "url": "https://bncs.mem.gov.cn/",
+      "category": "disaster",
+      "authority": "应急管理部",
+      "verified_date": "2026-12-13",
+      "covers": "应急避难场所官方信息入口",
+      "status": "仅核实平台地址与官方定位",
+      "note": "平台内具体查询方法本次未核实"
+    },
+    {
+      "id": "cma-home",
+      "title": "中国气象局政府门户网站",
+      "url": "https://www.cma.gov.cn/",
+      "category": "disaster",
+      "authority": "中国气象局",
+      "verified_date": "2026-12-13",
+      "covers": "官网结构、「气象预警」与「气象科普」入口地址",
+      "status": "首页已读",
+      "note": "预警等级划分标准与雷电预警信号分级本次未从中国气象局正文读到"
+    },
+    {
+      "id": "cma-alarm-map",
+      "title": "中国气象局气象预警地图",
+      "url": "https://weather.cma.cn/web/alarm/map.html",
+      "category": "disaster",
+      "authority": "中国气象局",
+      "verified_date": "2026-12-13",
+      "covers": "官方预警查询入口地址",
+      "status": "仅核实入口地址",
+      "note": "本次访问返回「WEB 应用防火墙 当前正在对访问请求进行人机识别检测」，未能读取预警内容，也未读到预警等级划分标准。"
+    }
+  ],
+  "verification_method": [
+    "核实日期 2026-12-13，逐条 web_fetch 抓取 url 并读取返回正文。",
+    "只把实际读到原文关键句的内容标为「正文已读并引用原文关键句」。",
+    "只读到标题/日期/入口的，在 status 与 note 中明确标注，未据此填写任何处置动作或数值。",
+    "未能访问的站点（nhc.gov.cn HTTP 412、119.gov.cn HTTP 405/412、cpr.heart.org 403、ifrc.org 403）不作为来源收录。",
+    "微信公众号文章触发人机验证，一律不作为原文依据。",
+    "未凭记忆填写任何医疗、急救、灾害数值。"
+  ]
+}

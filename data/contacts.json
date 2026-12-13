@@ -1,0 +1,115 @@
+{
+  "_comment": "国内公共应急号码。号码可能变更或因地区而异，使用前以当地应急管理部门公告为准。建议手抄在纸质载体上。",
+  "_disclaimer": "本文件只收录核实日期当天从权威来源读到原文的号码，以及明确标注为待核实的号码。见 DISCLAIMER.md 第 6 节。",
+  "_verified_date": "2026-12-13",
+  "contacts": [
+    {
+      "name": "公安报警",
+      "number": "110",
+      "scope": "刑事类警情、治安类警情、道路交通类警情、危及人身和财产安全或者社会治安秩序的群体性事件；公共设施险情、灾害事故以及其他危及人身和财产安全、公共安全等需要公安机关参与处置的紧急求助；对公安机关及其人民警察正在发生的违法违纪或者失职行为的投诉",
+      "authority": "国务院办公厅 / 公安机关",
+      "source": "https://www.gov.cn/zhengce/zhengceku/2022-05/16/content_5690655.htm",
+      "source_title": "国务院办公厅关于推动12345政务服务便民热线与110报警服务台高效对接联动的意见（国办发〔2022〕12号）",
+      "verified_date": "2026-12-13",
+      "verification_status": "已核实（受理范围读自该文件原文）"
+    },
+    {
+      "name": "火警",
+      "number": "119",
+      "scope": "火灾报警与处置",
+      "authority": "国家消防救援机构",
+      "source": "https://www.gov.cn/zhengce/zhengceku/2022-05/16/content_5690655.htm",
+      "source_title": "国务院办公厅关于推动12345政务服务便民热线与110报警服务台高效对接联动的意见（国办发〔2022〕12号）",
+      "verified_date": "2026-12-13",
+      "verification_status": "部分核实：该文件将 119 列为紧急热线；「119 即火警」的具体官方定义原文本次未从权威页面读到",
+      "review_note": "需专业人员复核：119 的具体受理范围定义"
+    },
+    {
+      "name": "急救",
+      "number": "120",
+      "scope": "院前急救",
+      "authority": "卫生健康行政部门 / 急救中心",
+      "source": "https://www.gov.cn/zhengce/zhengceku/2022-05/16/content_5690655.htm",
+      "source_title": "国务院办公厅关于推动12345政务服务便民热线与110报警服务台高效对接联动的意见（国办发〔2022〕12号）",
+      "verified_date": "2026-12-13",
+      "verification_status": "部分核实：该文件将 120 列为紧急热线；「120 即急救」的具体官方定义原文本次未从权威页面读到",
+      "review_note": "需专业人员复核：120 的具体受理范围定义"
+    },
+    {
+      "name": "交通事故报警",
+      "number": "122",
+      "scope": "道路交通事故报警",
+      "authority": "公安机关交通管理部门",
+      "source": "https://www.gov.cn/zhengce/zhengceku/2022-05/16/content_5690655.htm",
+      "source_title": "国务院办公厅关于推动12345政务服务便民热线与110报警服务台高效对接联动的意见（国办发〔2022〕12号）",
+      "verified_date": "2026-12-13",
+      "verification_status": "部分核实：该文件将 122 列为紧急热线；「122 即交通事故报警」的具体官方定义原文本次未从权威页面读到",
+      "review_note": "需专业人员复核：122 的具体受理范围定义"
+    },
+    {
+      "name": "政务服务便民热线",
+      "number": "12345",
+      "scope": "受理企业和群众各类非紧急诉求，包括经济调节、市场监管、社会管理、公共服务、生态环境保护等领域的咨询、求助、投诉、举报和意见建议等；提供 7×24 小时全天候人工服务",
+      "authority": "地方人民政府",
+      "source": "https://www.gov.cn/zhengce/zhengceku/2021-01/06/content_5577419.htm",
+      "source_title": "国务院办公厅关于进一步优化地方政务服务便民热线的指导意见（国办发〔2020〕53号）",
+      "verified_date": "2026-12-13",
+      "verification_status": "已核实（受理范围与 7×24 小时人工服务读自该文件原文）",
+      "note": "非紧急热线。紧急情况请拨 110 / 119 / 120 / 122。"
+    },
+    {
+      "name": "安全生产举报投诉",
+      "number": "12350",
+      "scope": "安全生产举报投诉",
+      "authority": "应急管理部",
+      "source": "https://www.mem.gov.cn/",
+      "source_title": "中华人民共和国应急管理部官网首页",
+      "verified_date": "2026-12-13",
+      "verification_status": "已核实（读自应急管理部官网首页原文「安全生产举报投诉电话:12350」）",
+      "note": "非紧急举报渠道。紧急事故请拨 110 / 119 / 120。"
+    },
+    {
+      "name": "水上遇险求救",
+      "number": "12395",
+      "scope": "水上遇险求救",
+      "authority": "水上搜救机构",
+      "source": "https://www.gov.cn/zhengce/zhengceku/2019-11/08/content_5450144.htm",
+      "source_title": "国务院办公厅关于加强水上搜救工作的通知（国办函〔2019〕109号）",
+      "verified_date": "2026-12-13",
+      "verification_status": "已核实（该文件原文提出实现「12395」水上遇险求救电话全覆盖）",
+      "review_note": "需专业人员复核：当地是否已完成该号码全覆盖部署，以当地公告为准"
+    },
+    {
+      "name": "森林草原火警",
+      "number": "以当地政府公布号码为准",
+      "scope": "森林草原火情报警",
+      "authority": "县级以上地方人民政府",
+      "source": "https://www.gov.cn/zhengce/zhengceku/202511/content_7049205.htm",
+      "source_title": "森林草原防灭火条例",
+      "verified_date": "2026-12-13",
+      "verification_status": "部分核实：该条例原文规定「县级以上地方人民政府应当公布森林草原火警电话等报警方式」，但本次未从权威正文核实到全国统一号码",
+      "note": "常见号码 12119 本次未从权威页面核实到，请以当地政府公布的号码为准",
+      "review_note": "需专业人员复核：森林草原火警号码因地区而异，请查询当地应急管理或林业草原部门公告"
+    },
+    {
+      "name": "国家突发事件预警信息发布",
+      "number": "待核实",
+      "scope": "预警信息接收与查询",
+      "authority": "中国气象局 / 应急管理部",
+      "source": "https://www.cma.gov.cn/",
+      "source_title": "中国气象局政府门户网站",
+      "verified_date": "2026-12-13",
+      "verification_status": "未核实：本次未从中国气象局或应急管理部正文读到该号码",
+      "note": "预警信息建议通过中国气象局预警地图查询：https://weather.cma.cn/web/alarm/map.html",
+      "review_note": "需专业人员复核：该号码是否存在及其准确用途"
+    }
+  ],
+  "usage_notes": [
+    "有信号时，拨打专业电话永远优先于查阅任何离线资料。",
+    "断网不等于断联：手机无网络时仍可能可以拨通紧急呼叫。",
+    "关键号码建议手抄在纸质卡片上，放在钱包、贴冰箱（见 knowledge/preparedness/documents.md）。",
+    "本项目不保证号码在所有地区、所有时段、所有运营商下都可接通。",
+    "号码可能变更、合并或因地区而异，使用前以当地应急管理部门公告为准。"
+  ],
+  "verification_method": "各条 verified_date 当天实际抓取 source 页面并读到原文关键句。未能读到原文的条目已在 verification_status 与 review_note 中明确标注，未按记忆填写。"
+}

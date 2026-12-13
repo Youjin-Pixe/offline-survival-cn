@@ -1,0 +1,27 @@
+{
+  "_comment": "offline-survival-cn 本地 AI 采样参数建议值。这些值用于降低编造倾向，不是安全保证。改 system-prompt.txt 前请先读 DISCLAIMER.md 第 8 节。",
+
+  "temperature": 0.2,
+  "_temperature_note": "低温度降低发散与编造。检索汇总场景不需要创意。",
+
+  "top_p": 0.9,
+  "_top_p_note": "配合低 temperature 使用。",
+
+  "top_k": 40,
+  "_top_k_note": "限制候选词数量，减少离谱输出。",
+
+  "repeat_penalty": 1.1,
+  "_repeat_penalty_note": "轻微惩罚重复，避免逐字循环。",
+
+  "max_tokens": 1024,
+  "_max_tokens_note": "应急场景要的是简短要点，不需要长文。",
+
+  "context_size": 8192,
+  "_context_size_note": "决定一次能塞进多少篇文档。检索场景 8K 起步；显存不够可降到 4096，但会限制能同时参考的文档数。",
+
+  "stop_sequences": [],
+  "_stop_sequences_note": "一般留空。若模型出现自问自答，可加入其对话结束标记。",
+
+  "_verified": "未实测。参数为通用建议值，实际效果取决于具体模型与推理运行时。请自行测试调整。",
+  "_verified_date": "2026-12-13"
+}
